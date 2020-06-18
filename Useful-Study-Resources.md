@@ -6,7 +6,7 @@ These sites are broken out into general reference sites, and sites where you can
 * [https://411hall.github.io](https://411hall.github.io)
 
 ## Practice
-* [https://overthewire.org/wargames/narnia](https://overthewire.org/wargames/narnia)
+* [https://overthewire.org/wargames/](https://overthewire.org/wargames/)
 
 # Books:
 * Kali Linux Revealed (ISBN: 978-0-9976156-0-9) _Note: This is also freely available through the [kali.training](https://kali.training) website_
